@@ -1,0 +1,5 @@
+-keepattributes Signature, InnerClasses, EnclosingMethod, *Annotation*
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn org.json.**
+-keep class com.proxystore.app.data.** { *; }

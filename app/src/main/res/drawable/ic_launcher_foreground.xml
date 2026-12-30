@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- glow -->
+    <path
+        android:fillColor="#3322D3EE"
+        android:pathData="M30,40c0,-8 6.5,-16 24,-16s24,8 24,16v30c0,6 -5,11 -11,11H41c-6,0 -11,-5 -11,-11z" />
+    <!-- shopping bag body -->
+    <path
+        android:fillColor="#FF1E293B"
+        android:strokeColor="#FF22D3EE"
+        android:strokeWidth="2.2"
+        android:pathData="M32,42h44c1.7,0 3,1.4 2.9,3.1L76.2,78c-0.2,3.3 -3,5.9 -6.3,5.9H38.1c-3.3,0 -6.1,-2.6 -6.3,-5.9L29.1,45.1C29,43.4 30.3,42 32,42z" />
+    <!-- bag handles -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFBBF24"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M42,42c0,-8 4.8,-13.5 12,-13.5S66,34 66,42" />
+    <!-- cube on bag -->
+    <path
+        android:fillColor="#FF22D3EE"
+        android:pathData="M54,48.2 L66.5,54.4 54,60.6 41.5,54.4z" />
+    <path
+        android:fillColor="#FF0891B2"
+        android:pathData="M41.5,54.4 L54,60.6 54,73.8 41.5,67.6z" />
+    <path
+        android:fillColor="#FF6366F1"
+        android:pathData="M54,60.6 L66.5,54.4 66.5,67.6 54,73.8z" />
+    <path
+        android:fillColor="#FFFBBF24"
+        android:pathData="M54,51.4 L60.2,54.4 54,57.4 47.8,54.4z" />
+</vector>
